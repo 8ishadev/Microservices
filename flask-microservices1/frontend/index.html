@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Microservices Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Microservices Dashboard</h1>
+    <p>Manage <strong>Users</strong> & <strong>Orders</strong></p>
+  </header>
+
+  <main>
+    <!-- Users Section -->
+    <section class="card">
+      <h2>Users</h2>
+      <div class="controls">
+        <input id="newUserName" placeholder="New User Name" />
+        <button id="createUser">Add User</button>
+        <button id="loadUsers">Load Users</button>
+      </div>
+      <table id="usersTable">
+        <thead>
+          <tr><th>ID</th><th>Name</th><th>Actions</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Orders Section -->
+    <section class="card">
+      <h2>Orders</h2>
+      <div class="controls">
+        <input id="newOrderUserId" type="number" placeholder="User ID" />
+        <input id="newOrderItem" placeholder="Item Name" />
+        <button id="createOrder">Add Order</button>
+        <button id="loadOrders">Load Orders</button>
+      </div>
+      <table id="ordersTable">
+        <thead>
+          <tr><th>Order ID</th><th>User ID</th><th>Item</th><th>Actions</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Frontend served via <strong>nginx</strong>. APIs: <strong>5001</strong> & <strong>5002</strong>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
